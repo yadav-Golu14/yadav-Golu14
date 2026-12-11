@@ -14,7 +14,7 @@
 
 ### About Me
 
-I build **backend systems, algorithmic tools, and full-stack web applications** with a focus on clean architecture, reproducibility, and performance.
+I build **backend systems, algorithmic tools** with a focus on clean architecture, reproducibility, and performance.
 
 - 🔭 Currently building **enterprise-grade Java / Spring Boot** services and **C++17 algorithmic benchmarks**
 - ⚙️ Interested in **distributed backends, data structures & algorithms, REST APIs, and containerized deployments**
